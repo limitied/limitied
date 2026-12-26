@@ -3,13 +3,13 @@
 
 15-year-old student in Bali and Jakarta building toward **software engineering** focused on Python, web development, math, and my first hackathons.
 
-🌐 **Portfolio:** #####
+🌐 **Portfolio:** [https://limitied.github.io/#projects)](https://limitied.github.io/#projects)
 📫 **Email:** emilioriley0@gmail.com
 
 ---
 
 ### Currently
-- **Building:** ##### (HTML, CSS, JS) and turning the **Koru Project** (student anti-loneliness initiative) into a simple web tool
+- **Building:** [(https://limitied.github.io/#projects)](https://limitied.github.io/#projects) (HTML, CSS, JS) and turning the **Koru Project** (student anti-loneliness initiative) into a simple web tool
 - **Learning:** Python fundamentals, web engineering, Git, and sharpening math through daily active practice
 - **Next milestone:** Shipping my first hackathon project in Q1 2027
 
