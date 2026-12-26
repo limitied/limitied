@@ -14,7 +14,7 @@
 - **Next milestone:** Shipping my first hackathon project in Q1 2027
 
 ### Beyond the keyboard
-- **Languages:** Indonesian (Fluent) · English (Fluent) · German (C2) · French (B1)
+- **Languages:** Indonesian (Fluent) · English (Fluent) · German (C2) · French (B1) · Spanish (A2)
 - **Athletics:** Nationally ranked junior tennis player representing DKI Jakarta (Peak **#89 Boys U12**, active U12 → U14)
 - **Music:** Classical piano (~RCM Grade 8 equivalent; repertoire includes Beethoven's *Moonlight Sonata, 3rd mvt*)
 - **Leadership:** Former Class President & Student Council contributor (DSJ) · Koru Project lead · upcoming Student Ambassador
