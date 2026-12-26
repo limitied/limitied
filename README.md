@@ -3,7 +3,7 @@
 
 15-year-old student in Jakarta building toward **software engineering** focused on Python, web development, math, and my first hackathons.
 
-🌐 **Portfolio:** [limitied.github.io](https://limitied.github.io)  
+🌐 **Portfolio:** ######
 📫 **Email:** emilioriley0@gmail.com
 
 ---
