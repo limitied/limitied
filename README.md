@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36874753/README.md)
 # Hi, I'm Emilio Birkin 👋
 
-15 year old student in Bali and Jakarta building toward **software engineering** focused on Python, web development, math, and my first hackathons.
+15 year old student in Bali  building toward **software engineering** focused on Python, web development, math, and my first hackathons.
 
 🌐 **Portfolio:** [https://limitied.github.io/#projects)](https://limitied.github.io/#projects)
 📫 **Email:** emilioriley0@gmail.com
